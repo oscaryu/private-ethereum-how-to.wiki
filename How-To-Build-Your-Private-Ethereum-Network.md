@@ -49,12 +49,12 @@ sudo geth attach ipc:/opt/eth/data/geth.ipc
 
 ## explorer
 
-`https://github.com/carsenk/explorer`
+`https://github.com/oscaryu/explorer`
 
 ## stats
 
 ```
+https://github.com/oscaryu/eth-netstats
+https://github.com/oscaryu/eth-net-intelligence-api
 https://github.com/ethereum/go-ethereum/wiki/Setting-up-monitoring-on-local-cluster
-https://github.com/cubedro/eth-netstats
-https://github.com/cubedro/eth-net-intelligence-api
 ```
